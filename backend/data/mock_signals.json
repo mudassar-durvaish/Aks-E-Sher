@@ -1,0 +1,63 @@
+{
+  "signals": [
+    {
+      "id": 1,
+      "timestamp": "2026-05-18T14:23:00+05:00",
+      "source": "Twitter/X",
+      "author": "@LahoriReporter99",
+      "message": "Johar Town mein paani bhar gaya, road completely block hai. Gari nahi nikal sakti. EMERGENCY hai yaar! #Lahore #Flood",
+      "location_hint": "Johar Town"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-05-18T14:31:00+05:00",
+      "source": "Facebook Community Group",
+      "author": "Asma Khalid",
+      "message": "Johar Town E block ke nazdik 3 feet paani hai. Bijli bhi gayi hai. Bachchon ko school se nahi la sake aaj. Koi help kare please.",
+      "location_hint": "Johar Town E Block"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-05-18T14:45:00+05:00",
+      "source": "WhatsApp Community",
+      "author": "Unknown Forward",
+      "message": "Sab dosto ko batao — Johar Town main road pe paani chadh gaya hai. Canal Road se jaana better hai abhi. WASA ko call karo!",
+      "location_hint": "Johar Town Main Blvd"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-05-18T14:52:00+05:00",
+      "source": "Twitter/X",
+      "author": "@JoharResident",
+      "message": "WASA ka pump abhi tak nahi aaya Johar Town mein. 2 ghante ho gaye paani nikaalne ka koi intezaam nahi. Embarrassing hai yeh haal.",
+      "location_hint": "Johar Town"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-05-18T15:03:00+05:00",
+      "source": "Rescue 1122 Hotline Log",
+      "author": "Operator #7",
+      "message": "Johar Town sector D mein 1 family phans gayi hai. Ground floor mein paani ghus gaya. Rihal e aam mein rukawat hai. Urgent help chahiye abhi.",
+      "location_hint": "Johar Town Sector D"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-05-18T15:11:00+05:00",
+      "source": "Twitter/X",
+      "author": "@JoharTownUpdate",
+      "message": "UPDATE: Johar Town ka saara paani nikal gaya! Roads bilkul clear hain, traffic normal chal raha hai. Koi masla nahi ab. Sab theek hai! #Lahore",
+      "location_hint": "Johar Town",
+      "_contradiction_flag": "DELIBERATE_CONTRADICTION — contradicts signals 1-5 and PMD alert"
+    }
+  ],
+  "weather_alert": {
+    "source": "PMD — Pakistan Meteorological Department",
+    "timestamp": "2026-05-18T12:00:00+05:00",
+    "type": "FLASH_FLOOD_WARNING",
+    "severity": "HIGH",
+    "message": "Heavy monsoon rainfall expected across Lahore district. Urban flooding highly probable in low-lying areas. Accumulation: 120mm in 6 hours. Citizens advised to avoid travel.",
+    "affected_areas": ["Johar Town", "Model Town", "Gulberg", "Garden Town"],
+    "duration_hours": 12,
+    "rainfall_mm": 120
+  }
+}
