@@ -5,7 +5,7 @@
 
 **Crisis Intelligence & Response Orchestrator**
 
-[![Hackathon](https://img.shields.io/badge/Hackathon-%23AISeekho2026-6366f1?style=for-the-badge)](https://aiseekho.com)
+[![Hackathon](https://img.shields.io/badge/Hackathon-%23AISeekho2026-6366f1?style=for-the-badge)](#)
 [![Challenge](https://img.shields.io/badge/Challenge-3%20%7C%20Crisis%20Intelligence-ef4444?style=for-the-badge)](#)
 [![Stack](https://img.shields.io/badge/Stack-FastAPI%20%2B%20Next.js-22d3ee?style=for-the-badge)](#)
 [![AI](https://img.shields.io/badge/AI-Google%20Antigravity%20%2B%20Gemini-f59e0b?style=for-the-badge)](#)
